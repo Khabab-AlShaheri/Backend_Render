@@ -25,7 +25,7 @@ SECRET_KEY = "django-insecure-q0*int4*+ge+9q*a0srjg*!dh4wi5kw6$_3c=r)e++cz9)j8i-
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['192.168.8.146','localhost',"backend-render-lycs.onrender.com"]
 
 
 # إعدادات البريد الإلكتروني لإرسال رمز التحقق
