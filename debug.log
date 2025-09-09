@@ -1,0 +1,6 @@
+Not Found: /
+"GET / HTTP/1.1" 404 2479
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 2530
+Not Found: /
+"GET / HTTP/1.1" 404 2479
